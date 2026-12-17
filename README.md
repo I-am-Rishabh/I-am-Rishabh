@@ -1,4 +1,4 @@
-# Hi, I'm Rishabh Prasad <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving hand" width="35" height="35" />
+# Hi, I'm Rishabh <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving hand" width="35" height="35" />
 
 **Software Engineer at Cognizant** · Java · Spring Boot · React
 
